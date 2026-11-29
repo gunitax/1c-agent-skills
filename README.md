@@ -15,6 +15,7 @@
 | [db-cfe-admin](skills/db-cfe-admin/SKILL.md) | скилл: управлять расширениями в информационной базе — список, безопасность, активность, удаление |
 | [db-load-xml](skills/db-load-xml/SKILL.md) | скилл: загрузить конфигурацию из XML-файлов (LoadConfigFromFiles) |
 | [db-update](skills/db-update/SKILL.md) | скилл: применить конфигурацию базы данных (UpdateDBCfg) |
+| [diag-tests](skills/diag-tests/SKILL.md) | скилл: диагностика падений тестов и «Не удалось провести» без причины в исключении - сначала очередь сообщений прогона, ловушки локализации и поиска кириллицы |
 | [ibsrv](skills/ibsrv/SKILL.md) | скилл: автономный сервер 1С — порты, публикация HTTP-сервисов, лицензирование сеансов, ремонт каталога данных |
 | [make-cf](skills/make-cf/SKILL.md) | скилл: собрать .cf конфигурации через одноразовую временную базу |
 | [make-cfe](skills/make-cfe/SKILL.md) | скилл: собрать .cfe расширения через одноразовую временную базу |
@@ -74,7 +75,7 @@
 ## Проверено
 
 - Скиллы из ERP-проекта (`bsl-code-standards`, `bsl-queries`, `cfe-*`, `db-*`, `make-*`,
-  `ibsrv`, `vanessa-ops`) — на реальном Windows-стенде 8.3.27 (конфигурация ERP 2.5);
+  `ibsrv`, `vanessa-ops`, `diag-tests`) — на реальном Windows-стенде 8.3.27 (конфигурация ERP 2.5);
   на Linux не проверялись.
 - Скиллы YAxUnit и Vanessa — на прогонах курса (Linux, платформа 8.5, Codex и Claude Code).
 - `checking-bsl-code` — на Linux с Java 21 и со сборкой со встроенной Java; Windows и macOS не проверены.
