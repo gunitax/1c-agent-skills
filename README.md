@@ -8,8 +8,22 @@
 | [testing-with-yaxunit](skills/testing-with-yaxunit/SKILL.md) | скилл: подключить YAxUnit, писать юнит- и интеграционные тесты в расширении тестов, запускать и читать jUnit |
 | [testing-with-vanessa](skills/testing-with-vanessa/SKILL.md) | скилл: писать сценарии Vanessa Automation по живым формам через MCP Vanessa, запускать пакетно, читать JUnit, статус и Allure |
 | [checking-bsl-code](skills/checking-bsl-code/SKILL.md) | скилл: прогнать доработку через BSL Language Server — ошибки, дефекты кода, уязвимости и стандарты 1С, только по изменённым файлам; скрипт сам скачивает закреплённую версию анализатора |
+| [bsl-code-standards](skills/bsl-code-standards/SKILL.md) | скилл: писать и ревьюить код 1С по стандартам v8std — именование, структура модулей, doc-комментарии, исключения, транзакции |
+| [bsl-queries](skills/bsl-queries/SKILL.md) | скилл: запросы 1С по разделу «Оптимизация запросов» v8std с обязательной проверкой индексов по XML-выгрузке |
+| [cfe-init](skills/cfe-init/SKILL.md) | скилл: создать XML-исходники расширения конфигурации с нуля |
+| [cfe-validate](skills/cfe-validate/SKILL.md) | скилл: проверить корректность расширения после создания или доработки |
+| [db-cfe-admin](skills/db-cfe-admin/SKILL.md) | скилл: управлять расширениями в информационной базе — список, безопасность, активность, удаление |
+| [db-load-xml](skills/db-load-xml/SKILL.md) | скилл: загрузить конфигурацию из XML-файлов (LoadConfigFromFiles) |
+| [db-update](skills/db-update/SKILL.md) | скилл: применить конфигурацию базы данных (UpdateDBCfg) |
+| [ibsrv](skills/ibsrv/SKILL.md) | скилл: автономный сервер 1С — порты, публикация HTTP-сервисов, лицензирование сеансов, ремонт каталога данных |
+| [make-cf](skills/make-cf/SKILL.md) | скилл: собрать .cf конфигурации через одноразовую временную базу |
+| [make-cfe](skills/make-cfe/SKILL.md) | скилл: собрать .cfe расширения через одноразовую временную базу |
+| [make-extension](skills/make-extension/SKILL.md) | скилл: вести расширения в каталоге extensions/ проекта — состав, заимствование, роли |
+| [vanessa-ops](skills/vanessa-ops/SKILL.md) | скилл: сопровождение Vanessa-стека — менеджер, тест-клиенты, MCP, VAExtension, ремонт |
 | [mcp/objects](mcp/objects) и [extensions/СервисОбъектов](extensions/СервисОбъектов) | MCP-сервер `onec-objects`: агент ищет типы и объекты, читает схему и объект, создаёт элемент справочника или непроведённый документ в вашей базе. Работает через HTTP-сервис расширения `СервисОбъектов` |
 | [mcp/bsl-platform](mcp/bsl-platform/start.mjs) | MCP-сервер `bsl-platform`: справка платформы (синтаксис-помощник) установленной у вас версии — сигнатуры, свойства типов, контекст исполнения. Запускает закреплённую версию [mcp-bsl-platform-context](https://github.com/alkoleft/mcp-bsl-platform-context) |
+| [docs/vanessa-mcp.md](docs/vanessa-mcp.md) | состав и развертывание стека Vanessa MCP: менеджер, тест-клиент, VAExtension, регистрация 38 инструментов; шаблоны лаунчера и VAParams — [templates/vanessa-mcp](templates/vanessa-mcp) |
+| [docs/bsl-context.md](docs/bsl-context.md) | MCP-сервер `bsl-context`: валидация кода 1С против справки платформы и индекса конфигурации из выгрузки XML ([Regsorm/bsl-context](https://github.com/Regsorm/bsl-context)) |
 | [Superpowers](https://github.com/obra/superpowers) | скиллы разработки от спецификации — brainstorming, планы, TDD, субагенты, проверка перед «готово». В этот репозиторий не входит: инструкция ставит его рядом отдельным клоном последней версии `main` апстрима и обновляет вместе с набором |
 | [docs/workflow.md](docs/workflow.md) | порядок доработки 1С с агентом: что значит каждый шаг Superpowers в 1С, какой уровень теста для чего, что проверить перед «готово» |
 
@@ -20,6 +34,11 @@
 Ничего не привязано к машине и к харнессу. Пути, базы, порты и учётная запись — в разделе
 «Окружение 1С» в `AGENTS.md` вашего проекта и в записи MCP вашего харнесса; агент
 заполняет их вместе с вами.
+
+Исключение — скиллы `ibsrv`, `vanessa-ops` и доки `vanessa-mcp.md`, `bsl-context.md`
+(добавлены из реального Windows-стенда, платформа 8.3.27, ERP 2.5): пути, порты и имена
+баз в них — пример работающего окружения, не требование; свои значения — в AGENTS.md
+проекта.
 
 ## Как подключить и обновить
 
@@ -50,6 +69,9 @@
 
 ## Проверено
 
+- Скиллы из ERP-проекта (`bsl-code-standards`, `bsl-queries`, `cfe-*`, `db-*`, `make-*`,
+  `ibsrv`, `vanessa-ops`) — на реальном Windows-стенде 8.3.27 (конфигурация ERP 2.5);
+  на Linux не проверялись.
 - Скиллы YAxUnit и Vanessa — на прогонах курса (Linux, платформа 8.5, Codex и Claude Code).
 - `checking-bsl-code` — на Linux с Java 21 и со сборкой со встроенной Java; Windows и macOS не проверены.
 - MCP-сервер — тестами (`npm test`) и на курсе в составе расширения учебного проекта.
