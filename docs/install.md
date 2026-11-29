@@ -38,10 +38,10 @@ npm-пакеты и копирование файлов не использов�
 - **для всех проектов на машине** — клон в `~/.agents/vendor/1c-agent-skills`.
 
 ```bash
-git submodule add https://github.com/av-leschinskiy/1c-agent-skills.git vendor/1c-agent-skills
+git submodule add https://github.com/gunitax/1c-agent-skills.git vendor/1c-agent-skills
 git submodule add -b main https://github.com/obra/superpowers.git vendor/superpowers
 # или для всех проектов:
-git clone https://github.com/av-leschinskiy/1c-agent-skills.git ~/.agents/vendor/1c-agent-skills
+git clone https://github.com/gunitax/1c-agent-skills.git ~/.agents/vendor/1c-agent-skills
 git clone https://github.com/obra/superpowers.git ~/.agents/vendor/superpowers
 ```
 
