@@ -44,11 +44,15 @@
 
 Скажите своему агенту:
 
-> Подключи скиллы и MCP из https://github.com/av-leschinskiy/1c-agent-skills по его инструкции.
+> Подключи скиллы и MCP из https://github.com/gunitax/1c-agent-skills по его инструкции.
 
 Обновить:
 
 > Обнови 1c-agent-skills по его инструкции.
+
+Набор развивает репозиторий [av-leschinskiy/1c-agent-skills](https://github.com/av-leschinskiy/1c-agent-skills)
+— в нём база набора (скиллы курса, MCP `onec-objects` и `bsl-platform`, расширение
+`СервисОбъектов`, порядок работы); при обновлении полезно сверяться с апстримом.
 
 ## Инструкция для агента
 
